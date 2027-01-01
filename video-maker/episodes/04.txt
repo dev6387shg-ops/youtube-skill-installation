@@ -1,0 +1,12 @@
+hook|आपका एसी चौबीस डिग्री पर चल रहा है, फिर भी चिपचिपी गर्मी लगती है। ज़रूरी नहीं कि एसी खराब हो।|AC 24°C par hai, phir bhi chipchipi garmi? AC kharab ho, yeh zaroori nahi.
+hook|शरीर को आराम सिर्फ तापमान से नहीं मिलता। पाँच और चीज़ें भी असर डालती हैं।|Aaraam sirf temperature se nahi milta. 5 aur cheezein bhi asar daalti hain.
+five|पहली, नमी। हवा में नमी ज़्यादा हो, तो पसीना सूखता नहीं, और चिपचिपा लगता है।|1. Nami: zyada ho toh paseena sookhta nahi, chipchipa lagta hai.
+five|दूसरी, हवा की रफ़्तार। चलती हवा शरीर से गर्मी ले जाती है।|2. Hawa ki speed: chalti hawa shareer se garmi le jaati hai.
+five|तीसरी चीज़, गर्म दीवारें और तेज़ धूप। इनकी गर्मी सीधे शरीर तक आती है।|3. Garam deewarein aur dhoop: shareer ko seedhi garmi milti hai.
+five|चौथी, आपके कपड़े। और पाँचवीं, आप बैठे हैं या काम कर रहे हैं।|4. Aapke kapde. 5. Aap baithe hain ya kaam kar rahe hain.
+rh|कमरे में नमी आम तौर पर चालीस से साठ प्रतिशत के बीच अच्छी मानी जाती है।|Kamre mein nami aam taur par 40% se 60% ke beech achhi maani jaati hai.
+rh|एसी ठंडा करने के साथ हवा से पानी भी निकालता है। वही पानी पाइप से टपकता है।|AC thanda karne ke saath hawa se paani bhi nikaalta hai. Wahi drain pipe se tapakta hai.
+do|तो क्या करें? बारिश के मौसम में ड्राई मोड आज़माइए।|Toh kya karein? Baarish ke mausam mein DRY mode aazmaiye.
+do|एसी के साथ छत का पंखा धीमा चलाइए। तब छब्बीस डिग्री पर भी आराम मिल सकता है।|AC ke saath ceiling fan dheema chalaiye. 26°C par bhi aaraam mil sakta hai.
+do|धूप वाली खिड़की पर पर्दा लगाइए, और दरवाज़े बंद रखिए।|Dhoop wali khidki par parda lagaiye, aur darwaze band rakhiye.
+end|आप एसी कितने पर चलाते हैं? कमेंट में बताइए। अगले वीडियो में, साइक्रोमेट्रिक चार्ट आसान भाषा में।|Aap AC kitne par chalate hain? Comment karein. Agla: Psychrometric chart aasaan bhasha mein.

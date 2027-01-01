@@ -1,0 +1,13 @@
+hook|एसी चल रहा है, पर कमरा ठंडा नहीं हो रहा? गैस भरवाने से पहले रुकिए।|AC chal raha hai, par kamra thanda nahi ho raha? Gas bharwane se pehle rukiye!
+hook|पहले ये पाँच चीज़ें, इसी क्रम में चेक कीजिए। पहली तीन आप खुद देख सकते हैं।|Pehle ye 5 cheezein isi order mein check karein. Pehli 3 aap khud dekh sakte hain.
+s1|पहली चीज़, रिमोट। मोड कूल पर रखिए, यानी बर्फ के निशान वाला मोड।|1. Remote: mode COOL par rakhiye, yaani snowflake wala nishaan.
+s1|तापमान चौबीस पर रखिए, पंखा तेज़ कीजिए, और दरवाज़े खिड़की बंद कीजिए।|Temperature 24, fan tez, aur darwaze-khidki band.
+s2|दूसरी चीज़, फ़िल्टर। एसी बंद करके फ़िल्टर निकालिए। धूल जमी है, तो हवा कम आएगी।|2. Filter: AC band karke nikaaliye. Dhool jami hai toh hawa kam aayegi.
+s2|फ़िल्टर को पानी से धोइए, पूरा सुखाइए, और फिर वापस लगाइए।|Filter ko paani se dhoiye, poora sukhaiye, phir wapas lagaiye.
+s3|तीसरी चीज़, बाहर वाली यूनिट। क्या उसका पंखा घूम रहा है? क्या उसके सामने सामान रखा है?|3. Baahar wali unit: fan ghoom raha hai? Saamne saamaan toh nahi rakha?
+s3|देखने के लिए बालकनी या खिड़की से बाहर मत झुकिए। शक हो, तो टेक्नीशियन को बुलाइए।|Balcony ya khidki se baahar mat jhukiye. Shak ho toh technician bulaiye.
+s4|चौथी चीज़, बिजली के पार्ट। जैसे कैपेसिटर और कंप्रेसर। यह काम सिर्फ टेक्नीशियन का है।|4. Electrical parts: capacitor, compressor. Yeh kaam SIRF technician ka hai.
+s4|मेन स्विच बंद होने के बाद भी, कैपेसिटर में करंट बचा रह सकता है।|Main switch band hone ke baad bhi capacitor mein charge bacha reh sakta hai.
+s5|पाँचवीं चीज़, गैस। गैस अपने आप खर्च नहीं होती। कम है, तो कहीं लीक है।|5. Gas: apne aap kharch nahi hoti. Kam hai, toh kahin leak hai.
+s5|इसलिए पहले लीक ठीक करवाइए, फिर गैस भरवाइए। सिर्फ ऊपर से गैस डालना पक्का इलाज नहीं है।|Pehle leak theek karwaiye, phir gas. Sirf top-up pakka ilaaj nahi hai.
+end|आपके एसी में दिक्कत कौन से चेक पर मिली? कमेंट में बताइए। अगले वीडियो में, एक टन या डेढ़ टन।|Aapke AC mein dikkat kaunse check par mili? Comment karein. Agla video: 1 ton ya 1.5 ton?

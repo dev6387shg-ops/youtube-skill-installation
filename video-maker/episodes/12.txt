@@ -1,0 +1,11 @@
+hook|बड़ी मोटर चालू होते ही लाइट डिम हो जाती है? वजह है, स्टार्टिंग करंट।|Badi motor chalu hote hi light dim? Wajah: STARTING CURRENT.
+why|मोटर रुकी हुई हालत से चलते समय, अपने सामान्य करंट से कई गुना ज़्यादा करंट खींचती है।|Motor start hote samay normal se kai guna zyada current kheenchti hai.
+dol|पहला तरीका है डीओएल, यानी डायरेक्ट ऑन लाइन। मोटर को सीधे पूरा वोल्टेज मिलता है।|1. DOL (Direct On Line): motor ko seedhe poora voltage.
+dol|यह सस्ता और आसान है, और ताकत पूरी मिलती है। पर करंट का झटका बड़ा होता है।|Sasta, aasaan, poora torque. Par current ka jhatka bada.
+sd|दूसरा तरीका है स्टार डेल्टा। मोटर पहले स्टार में चलती है, फिर कुछ सेकंड बाद डेल्टा में बदल जाती है।|2. STAR-DELTA: pehle STAR, kuch second baad DELTA.
+sd|स्टार में हर वाइंडिंग को सिर्फ अट्ठावन प्रतिशत वोल्टेज मिलता है।|Star mein har winding ko sirf 58% voltage.
+cmp|इससे लाइन का करंट, डीओएल के मुकाबले एक तिहाई रह जाता है।|Isse line current DOL ke muqable 1/3 reh jaata hai.
+cmp|पर ताकत यानी टॉर्क भी एक तिहाई हो जाता है। इसलिए मोटर को हल्के लोड पर चालू करते हैं।|Par TORQUE bhi 1/3. Isliye motor ko halke load par start karte hain.
+use|छोटी मोटर पर डीओएल, और बड़ी मोटर पर स्टार डेल्टा, सॉफ्ट स्टार्टर या वीएफडी लगाते हैं।|Chhoti motor: DOL. Badi motor: Star-Delta, soft starter ya VFD.
+safe|यह वीडियो सिर्फ समझने के लिए है। पैनल का काम, प्रशिक्षित इलेक्ट्रीशियन से ही करवाइए।|Yeh sirf samajhne ke liye hai. Panel ka kaam trained electrician se hi.
+end|आपकी साइट पर कौन सा स्टार्टर है? कमेंट में बताइए। अगले वीडियो में, सेफ्टी के दस नियम।|Aapki site par kaunsa starter hai? Comment karein. Agla: safety ke 10 niyam.

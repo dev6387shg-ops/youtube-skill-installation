@@ -1,0 +1,20 @@
+# secrets
+.env
+.env.*
+*.pem
+*.key
+# installed packages and models
+node_modules/
+.venv/
+__pycache__/
+video-maker/models
+# generated output
+video-maker/episodes/*.wav
+video-maker/episodes/*.wav.txt
+video-maker/episodes/*.mp4
+video-maker/episodes/*.jpg
+video-maker/episodes/*.tl.js
+video-maker/episodes/*.html
+!video-maker/episodes/*.page.html
+channel/videos/
+*.pdf

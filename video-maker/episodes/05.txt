@@ -1,0 +1,12 @@
+hook|साइक्रोमेट्रिक चार्ट देखकर डर लगता है? असल में यह सिर्फ हवा का नक्शा है।|Psychrometric chart se darr lagta hai? Yeh sirf HAWA KA NAKSHA hai.
+ax|नीचे की लाइन पर तापमान है, यानी ड्राई बल्ब। दाईं तरफ जाओ, तो हवा गर्म।|Neeche: temperature (dry bulb). Daayin taraf jao toh hawa garam.
+ax|दाईं तरफ खड़ी लाइन पर नमी है, यानी हवा में कितना पानी है। ऊपर जाओ, तो पानी ज़्यादा।|Daayin taraf: hawa mein paani. Upar jao toh paani zyada.
+sat|यह सबसे ऊपर वाली मुड़ी हुई लाइन, सौ प्रतिशत नमी की है। इससे ज़्यादा पानी हवा में नहीं रुक सकता।|Sabse upar wali curve: 100% RH. Isse zyada paani hawa mein nahi ruk sakta.
+sat|इसके नीचे की मुड़ी लाइनें, अस्सी, साठ, चालीस और बीस प्रतिशत नमी दिखाती हैं।|Neeche ki curves: 80%, 60%, 40% aur 20% RH.
+pt|अब एक उदाहरण। हवा तीस डिग्री पर है, और नमी पचास प्रतिशत। चार्ट पर यह बिंदु बना।|Example: hawa 30°C aur nami 50%. Chart par yeh bindu bana.
+pt|इस बिंदु से सीधे बाईं तरफ जाओ। जहाँ ऊपर वाली लाइन मिले, वह ड्यू पॉइंट है। लगभग अठारह डिग्री।|Seedhe baayin taraf jao. Jahan 100% curve mile, wahi DEW POINT: lagbhag 18°C.
+pt|यानी अठारह डिग्री से ठंडी सतह पर, इस हवा से पानी की बूँदें बनने लगेंगी।|Yaani 18°C se thandi satah par is hawa se paani ki boondein banengi.
+cool|एसी के अंदर यही होता है। हवा पहले ठंडी होती है, फिर कॉइल पर उसका पानी निकलता है।|AC ke andar yahi hota hai: hawa pehle thandi, phir coil par paani nikalta hai.
+cool|इसलिए एसी तापमान भी घटाता है, और नमी भी।|Isliye AC temperature bhi ghatata hai, aur nami bhi.
+recap|याद रखिए। दाएँ मतलब गर्म, ऊपर मतलब ज़्यादा पानी, और मुड़ी लाइनें मतलब नमी प्रतिशत।|Yaad rakhiye: daayein = garam, upar = zyada paani, curves = RH%.
+end|कौन सी बात समझ नहीं आई? कमेंट में पूछिए। अगले वीडियो में, कमरे में ताज़ी हवा क्यों ज़रूरी है।|Kaunsi baat samajh nahi aayi? Comment mein poochhiye. Agla: taazi hawa kyun zaroori hai?

@@ -1,0 +1,5 @@
+{
+  "name": "youtube-transcript",
+  "version": "0.1.0",
+  "description": "Get the transcript of a YouTube video from a link or video ID and save it as a text file."
+}

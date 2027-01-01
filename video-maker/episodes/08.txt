@@ -1,0 +1,12 @@
+hook|पंखे की स्पीड सिर्फ बीस प्रतिशत कम करने पर, बिजली लगभग आधी हो सकती है। यकीन नहीं हुआ?|Fan ki speed sirf 20% kam, aur bijli lagbhag AADHI ho sakti hai. Yakeen nahi hua?
+law|इसके पीछे पंखे के तीन नियम हैं। इन्हें फैन लॉ कहते हैं।|Iske peeche fan ke 3 niyam hain: FAN LAWS.
+law|पहला नियम। स्पीड जितनी बदलेगी, हवा भी उतनी ही बदलेगी।|Niyam 1: speed jitni badlegi, HAWA bhi utni hi.
+law|दूसरा नियम। दबाव, स्पीड के वर्ग के हिसाब से बदलता है।|Niyam 2: PRESSURE speed ke square (²) se badalta hai.
+law|तीसरा नियम। बिजली की ताकत, स्पीड के घन के हिसाब से बदलती है। यही असली कमाल है।|Niyam 3: POWER speed ke cube (³) se badalti hai. Yahi asli kamaal hai!
+ex|चलिए हिसाब लगाते हैं। स्पीड को सौ से घटाकर अस्सी प्रतिशत किया, तो हवा भी अस्सी प्रतिशत हो गई।|Hisaab: speed 100% se 80%. Hawa bhi 80%.
+ex|दबाव रह गया, चौंसठ प्रतिशत।|Pressure: 0.8 × 0.8 = 64%.
+ex|और बिजली, लगभग इक्यावन प्रतिशत। यानी करीब आधी।|Power: 0.8 × 0.8 × 0.8 = lagbhag 51%. Yaani kareeb aadhi!
+rev|उल्टा भी सच है। स्पीड दस प्रतिशत बढ़ाओ, तो बिजली लगभग तैंतीस प्रतिशत बढ़ती है।|Ulta bhi sach: speed 10% badhao, toh bijli lagbhag 33% badhti hai.
+vfd|इसीलिए बड़े पंखों पर वीएफडी लगाते हैं। यह मोटर की स्पीड ज़रूरत के हिसाब से बदलता है।|Isiliye bade fan par VFD lagate hain: motor ki speed zaroorat ke hisaab se.
+vfd|ध्यान रहे, यह आदर्श हिसाब है। असली सिस्टम में बचत थोड़ी कम हो सकती है।|Dhyaan rahe: yeh ideal hisaab hai. Asli system mein bachat kam ho sakti hai.
+end|क्या आपकी साइट पर वीएफडी लगा है? कमेंट में बताइए। अगले वीडियो में, गैसों का फ़र्क।|Aapki site par VFD laga hai? Comment karein. Agla: R22, R410A aur R32 mein fark.

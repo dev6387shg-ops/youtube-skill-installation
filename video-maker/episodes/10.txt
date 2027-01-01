@@ -1,0 +1,11 @@
+hook|आपके स्प्लिट एसी में कॉपर के दो पाइप होते हैं, एक मोटा और एक पतला। इनका साइज़ गलत हो, तो क्या होगा?|Split AC mein 2 copper pipe: ek mota, ek patla. Size galat ho toh kya hoga?
+two|पतला पाइप, लिक्विड लाइन है। इसमें रेफ्रिजरेंट ज़्यादातर तरल होता है।|Patla pipe = LIQUID LINE. Refrigerant zyadatar liquid.
+two|मोटा पाइप, गैस लाइन है। गैस ज़्यादा जगह लेती है, इसलिए पाइप मोटा चाहिए।|Mota pipe = GAS LINE. Gas zyada jagah leti hai, isliye pipe mota.
+small|अगर गैस पाइप छोटा लगाया, तो दबाव रास्ते में गिर जाता है। ठंडक कम, और बिजली ज़्यादा।|Gas pipe CHHOTA: pressure drop. Thandak kam, bijli zyada.
+big|और अगर बहुत मोटा लगाया, तो गैस धीमी हो जाती है, और कंप्रेसर का तेल वापस नहीं आ पाता।|Bahut MOTA: gas dheemi, compressor ka oil wapas nahi aata.
+big|बिना तेल के, कंप्रेसर खराब हो सकता है।|Oil ke bina compressor kharab ho sakta hai.
+len|लंबाई भी मायने रखती है। पाइप जितना लंबा, और मोड़ जितने ज़्यादा, नुकसान उतना ज़्यादा।|Lambai bhi: pipe lamba aur mod zyada = nuksaan zyada.
+rule|तो सही तरीका क्या है? साइज़ हमेशा कंपनी के मैनुअल से लीजिए।|Sahi tareeka: 1. Size hamesha company ke manual se.
+rule|पाइप छोटा और सीधा रखिए, और मोड़ने के लिए बेंडर इस्तेमाल कीजिए।|2. Pipe chhota aur seedha. Modne ke liye bender.
+rule|दोनों पाइप पर इंसुलेशन लगाइए। और लंबाई ज़्यादा हो, तो गैस मैनुअल के हिसाब से जोड़िए।|3. Dono pipe par insulation. 4. Lamba pipe ho toh gas manual ke hisaab se.
+end|आपके एसी का पाइप कितना लंबा है? कमेंट में बताइए। अगले वीडियो में, एसी से पानी क्यों टपकता है।|Aapke AC ka pipe kitna lamba hai? Comment karein. Agla: AC se paani kyun tapakta hai?

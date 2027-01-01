@@ -1,0 +1,13 @@
+hook|टेक्नीशियन भाइयों और बहनों, एसी के काम में एक गलती जान ले सकती है। इसलिए ये दस नियम याद रखिए।|Technician bhaiyon aur behnon, AC ke kaam mein ek galti jaan le sakti hai. Ye 10 niyam yaad rakhiye.
+a|एक। पहले मेन स्विच बंद कीजिए, ताला लगाइए, और टेस्टर से चेक कीजिए।|1. Main switch OFF, lock lagaiye, tester se check.
+a|दो। कैपेसिटर को सही तरीके से डिस्चार्ज किए बिना मत छुइए।|2. Capacitor discharge kiye bina mat chhuiye.
+a|तीन। चश्मा और दस्ताने पहनिए। रेफ्रिजरेंट आँख और त्वचा को जला सकता है।|3. Chashma aur gloves. Refrigerant aankh aur skin jala sakta hai.
+a|चार। ऊँचाई पर सेफ्टी बेल्ट पहनिए, और सीढ़ी को पक्का टिकाइए।|4. Oonchai par safety harness, aur seedhi pakki.
+a|पाँच। गैस वाली जगह पर हवा का रास्ता खुला रखिए। गैस ऑक्सीजन की जगह ले लेती है।|5. Hawa ka raasta khula. Gas oxygen ki jagah le leti hai.
+b|छह। लीक टेस्ट सूखी नाइट्रोजन से कीजिए, रेगुलेटर लगाकर। ऑक्सीजन से कभी नहीं, धमाका हो सकता है।|6. Leak test: dry NITROGEN + regulator. OXYGEN KABHI NAHI, dhamaka ho sakta hai!
+b|सात। गैस सिलेंडर को आग या तेज़ गर्मी से दूर रखिए, और ज़रूरत से ज़्यादा मत भरिए।|7. Cylinder aag aur garmi se door. Zyada mat bhariye.
+b|आठ। ब्रेज़िंग से पहले पाइप की गैस निकालिए, और आग बुझाने वाला यंत्र पास रखिए।|8. Brazing se pehle gas recover, aur fire extinguisher paas.
+b|नौ। आर बत्तीस और आर दो सौ नब्बे ज्वलनशील हैं। चिंगारी से दूर रहिए, और सही औज़ार लीजिए।|9. R32 aur R290 jwalansheel. Chingaari door, sahi tools.
+b|दस। जोखिम वाला काम अकेले कभी न करें, और जल्दबाज़ी बिल्कुल न करें।|10. Akele risky kaam nahi. Jaldbaazi kabhi nahi.
+note|यह सिर्फ याद दिलाने के लिए है। पूरी ट्रेनिंग और कंपनी का मैनुअल ज़रूर फॉलो कीजिए।|Yeh sirf yaad dilane ke liye hai. Poori training aur manual zaroor follow karein.
+end|यह वीडियो अपने टेक्नीशियन दोस्त को भेजिए। और बताइए, अगली सीरीज़ किस पर बनाएँ?|Yeh video apne technician dost ko bhejiye. Agli series kis par banayein?

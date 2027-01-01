@@ -1,0 +1,12 @@
+hook|बंद एसी कमरे में कुछ घंटे बाद सुस्ती या सिरदर्द होता है? वजह हवा हो सकती है।|Band AC kamre mein susti ya sir dard? Wajah HAWA ho sakti hai.
+split|ज़्यादातर घर वाले स्प्लिट एसी बाहर की हवा अंदर नहीं लाते। वही हवा बार बार घूमती है।|Zyadatar split AC baahar ki hawa nahi laate. Wahi hawa baar-baar ghoomti hai.
+co2|हम साँस में कार्बन डाइऑक्साइड छोड़ते हैं। बंद कमरे में वह बढ़ती जाती है।|Hum saans mein CO2 chhodte hain. Band kamre mein woh badhti jaati hai.
+co2|साथ में बदबू, धूल और रसायन भी जमा होते हैं।|Saath mein badboo, dhool aur chemicals bhi jama hote hain.
+fresh|इसका इलाज है, वेंटिलेशन। यानी बाहर की ताज़ी हवा अंदर, और पुरानी हवा बाहर।|Ilaaj hai VENTILATION: taazi hawa andar, purani hawa baahar.
+fresh|घर में दिन में कुछ देर खिड़की खोलिए, जब बाहर की हवा साफ़ हो।|Ghar mein din mein kuch der khidki kholiye, jab baahar ki hawa saaf ho.
+fresh|ऑफिस और अस्पताल में ताज़ी हवा की मात्रा, लोगों की गिनती और जगह के हिसाब से तय होती है।|Office aur hospital mein taazi hawa logon ki ginti aur jagah ke hisaab se tay hoti hai.
+filt|अब फ़िल्टर। एसी की जाली सिर्फ मोटी धूल रोकती है।|Ab filter: AC ki jaali sirf moti dhool rokti hai.
+filt|बीच का फाइन फ़िल्टर, छोटे कण भी पकड़ता है।|Fine filter chhote kan bhi pakadta hai.
+filt|और हेपा फ़िल्टर बहुत बारीक कण भी रोकता है। इसे ऑपरेशन थिएटर और क्लीन रूम में लगाते हैं।|HEPA filter bahut baareek kan bhi rokta hai: operation theatre aur clean room mein.
+note|ध्यान दीजिए, फ़िल्टर धूल रोकता है, कार्बन डाइऑक्साइड नहीं। उसके लिए ताज़ी हवा ही चाहिए।|Dhyaan dein: filter dhool rokta hai, CO2 nahi. Uske liye taazi hawa hi chahiye.
+end|आप खिड़की दिन में कितनी बार खोलते हैं? कमेंट में बताइए। अगले वीडियो में, डक्ट क्या होता है।|Aap khidki kitni baar kholte hain? Comment karein. Agla: duct kya hota hai?

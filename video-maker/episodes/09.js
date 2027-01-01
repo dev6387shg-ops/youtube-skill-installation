@@ -1,0 +1,9 @@
+const G=[['R22','#4f9d5d',['Purane AC','Ozone ko nuksaan','Hataya ja raha hai']],['R134a','#3b8fd0',['Gaadi ke AC, chiller','Ozone safe','GWP zyada']],['R410A','#c9508a',['Split AC','Ozone safe','Pressure zyada']],['R32','#d9822b',['Naye AC','GWP kam','Halki jwalansheel']]];
+const S={hook(t){bg();[0,2,3].forEach((k,i)=>cyl(480+i*480,420,1.7,G[k][1],G[k][0]));T('FARK KYA HAI?',960,790,110,C.y,'center',900)},
+r(t,L){bg();const a=act(t,L);head('4 aam refrigerant');G.forEach(([n,c,l],i)=>{const X=255+i*470,o=i==a;x.globalAlpha=i<=a?1:.18;R(X-215,160,430,690,26,'#0e1a2b',o?C.y:c,o?9:4);cyl(X,360,.95,c,n);l.forEach((s,k)=>F(s,X,610+k*76,40,395,C.w,'center',600));x.globalAlpha=1})},
+gwp(t,L){bg();head('GWP: kam = achha');const e=ez((t-L[0])/2);[['R22',1810,G[0][1]],['R134a',1430,G[1][1]],['R410A',2088,G[2][1]],['R32',675,G[3][1]]].forEach(([n,v,c],i)=>bar(230+i*410,780,210,470,v/2300*e,c,n,''+Math.round(v*e)));T('CO2 = 1 (100 saal, IPCC AR4)',960,868,32,C.mut)},
+fire(t){bg();head('R32: halki jwalansheel',C.hot);cyl(480,470,1.9,G[3][1],'R32');flame(960,560,1.5,t);['Sahi tools','Khuli hawa','Aag aur spark door'].forEach((s,i)=>{tick(1220,300+i*160);F(s,1300,300+i*160,56,560,C.w,'left')})},
+mix(t,L){bg();head('Gas kabhi mat milaiye',C.hot);cyl(560,430,1.6,G[0][1],'R22');T('+',960,440,160);cyl(1360,430,1.6,G[2][1],'R410A');cross(960,440,4);if(t>=L[1])['Pressure','Oil','Parts'].forEach((s,i)=>pill(s+' alag',480+i*480,800,420,C.y,52))},
+lab(t){bg();head('AC ka label dekhiye');odu(480,470,1.5,t);R(1000,230,760,480,20,'#eef3f8',C.y,8);T('Refrigerant',1380,320,56,'#5b6f84');T('R32',1380,430,120,'#10202f','center',900);T('Quantity: label par',1380,560,54,'#24476b');T('(example)',1380,650,40,'#5b6f84')},
+end(t){nxt('Copper pipe ka sahi size','Aapke AC mein kaunsi gas?')}};
+function thumb(){th('R22  R410A  R32','AC GAS KA FARK',()=>[0,2,3].forEach((k,i)=>cyl(480+i*480,310,1.55,G[k][1],G[k][0])))}

@@ -1,0 +1,14 @@
+hook|एसी के लेबल पर कहीं टन लिखा होता है, कहीं बीटीयू, और कहीं किलोवाट। क्या ये अलग अलग चीज़ें हैं?|AC ke label par kahin TON, kahin BTU, kahin kW. Kya ye alag cheezein hain?
+hook|जी नहीं, ये तीनों गर्मी नापने के तरीके हैं। जैसे दूरी, किलोमीटर में भी नापते हैं और मील में भी।|Nahi! Teenon garmi naapne ke tareeke hain. Jaise doori, km mein bhi aur mile mein bhi.
+btu|सबसे छोटा है बीटीयू। एक माचिस की तीली पूरी जलने पर, लगभग एक बीटीयू गर्मी देती है।|Sabse chhota: BTU. Ek maachis ki teeli poori jalne par lagbhag 1 BTU garmi deti hai.
+ton|अब बात करते हैं टन की। पुराने ज़माने में ठंडक बर्फ से मिलती थी।|Ab TON. Purane zamaane mein thandak barf se milti thi.
+ton|एक अमेरिकी टन बर्फ, चौबीस घंटे में पिघलकर जितनी गर्मी सोखती है, उसी को एक टन कूलिंग कहा गया।|1 US ton barf (907 kg) 24 ghante mein pighalkar jitni garmi sokhti hai = 1 ton cooling.
+ton|इसका मतलब है, हर घंटे बारह हज़ार बीटीयू।|Yaani har ghante 12,000 BTU.
+kw|और किलोवाट? एक किलोवाट बराबर, लगभग तीन हज़ार चार सौ बारह बीटीयू हर घंटे।|Aur kW? 1 kW = lagbhag 3,412 BTU har ghante.
+kw|इसलिए एक टन का एसी, लगभग साढ़े तीन किलोवाट कूलिंग देता है। और डेढ़ टन का, लगभग पाँच दशमलव तीन किलोवाट।|1 ton = lagbhag 3.5 kW cooling. 1.5 ton = lagbhag 5.3 kW cooling.
+trick|अब सबसे बड़ी गलती। लोग कूलिंग के किलोवाट को, बिजली के किलोवाट समझ लेते हैं।|Sabse badi galti: log COOLING ke kW ko BIJLI ke kW samajh lete hain.
+trick|मान लीजिए, एसी पाँच दशमलव तीन किलोवाट कूलिंग देता है, और डेढ़ किलोवाट बिजली लेता है।|Maan lijiye AC 5.3 kW cooling deta hai, aur 1.5 kW bijli leta hai.
+trick|वजह यह है। गर्मी पहले से कमरे में होती है, एसी उसे सिर्फ बाहर निकालता है।|Wajah: garmi pehle se kamre mein hoti hai, AC use sirf baahar nikaalta hai.
+bill|बिजली के बिल के लिए, बिजली वाले किलोवाट देखिए। डेढ़ किलोवाट पर एक घंटा पूरा चले, तो डेढ़ यूनिट।|Bill ke liye bijli wale kW dekhiye. 1.5 kW par 1 ghanta poora chale = 1.5 unit.
+recap|याद रखिए। एक टन, बारह हज़ार बीटीयू हर घंटे, और साढ़े तीन किलोवाट कूलिंग। तीनों एक ही बात हैं।|Yaad rakhiye: 1 ton = 12,000 BTU har ghante = 3.5 kW cooling. Ek hi baat!
+end|अगले वीडियो में देखेंगे, चौबीस डिग्री पर भी गर्मी क्यों लगती है। आपके एसी पर क्या लिखा है? कमेंट में बताइए।|Agla video: 24°C par bhi garmi kyun lagti hai? Aapke AC par kya likha hai? Comment karein.

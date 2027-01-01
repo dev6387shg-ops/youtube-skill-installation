@@ -1,0 +1,11 @@
+hook|मॉल या ऑफिस में एसी दिखता नहीं, फिर भी हर कोने में ठंडक होती है। कैसे? डक्ट से।|Mall ya office mein AC dikhta nahi, phir bhi har kone mein thandak. Kaise? DUCT se.
+path|सबसे पहले एएचयू, यानी एयर हैंडलिंग यूनिट। इसमें फ़िल्टर, ठंडी कॉइल और बड़ा पंखा होता है।|1. AHU (Air Handling Unit): filter, thandi coil aur bada fan.
+path|पंखा ठंडी हवा को सप्लाई डक्ट में भेजता है। डक्ट हवा का बंद रास्ता है।|2. Fan thandi hawa ko SUPPLY DUCT mein bhejta hai. Duct = hawa ka band raasta.
+path|छत पर लगे डिफ्यूज़र, हवा को कमरे में चारों तरफ फैलाते हैं।|3. Chhat ke DIFFUSER hawa ko kamre mein chaaron taraf phailate hain.
+path|फिर कमरे की गर्म हवा, रिटर्न डक्ट से वापस एएचयू में जाती है।|4. Kamre ki garam hawa RETURN DUCT se wapas AHU mein jaati hai.
+size|अब डक्ट का साइज़। डक्ट छोटा है, तो हवा तेज़ भागेगी। शोर होगा, और पंखे पर ज़ोर पड़ेगा।|Duct chhota: hawa tez, shor zyada, fan par zor.
+size|डक्ट बहुत बड़ा है, तो जगह और पैसा दोनों ज़्यादा लगेंगे।|Duct bahut bada: jagah aur paisa dono zyada.
+tips|तीन बातें याद रखिए। पहली, डक्ट में लीकेज नहीं होना चाहिए, वरना ठंडी हवा रास्ते में ही निकल जाएगी।|1. Leakage nahi: warna thandi hawa raaste mein hi nikal jaayegi.
+tips|दूसरी, डक्ट पर इंसुलेशन लगाइए, ताकि बाहर की गर्मी अंदर न आए और पानी न टपके।|2. Insulation: baahar ki garmi andar na aaye, aur paani na tapke.
+tips|तीसरी, मोड़ कम और गोल रखिए, ताकि हवा आसानी से बहे।|3. Mod kam aur gol rakhiye, taaki hawa aasaani se bahe.
+end|आपने डक्ट कहाँ देखा है? कमेंट में बताइए। अगले वीडियो में, पंखे की स्पीड और बिजली का रिश्ता।|Aapne duct kahan dekha hai? Comment karein. Agla: fan speed aur bijli ka rishta.

@@ -1,0 +1,10 @@
+hook|एसी के पाइप या डक्ट से पानी टपक रहा है? ज़रूरी नहीं कि पाइप फटा हो।|AC ke pipe ya duct se paani tapak raha hai? Zaroori nahi ki pipe phata ho.
+glass|ठंडे पानी का गिलास याद कीजिए। बाहर से भी गीला हो जाता है। वह पानी हवा से आता है।|Thande paani ka glass baahar se bhi geela hota hai. Woh paani HAWA se aata hai.
+dew|हवा जब बहुत ठंडी सतह को छूती है, तो उसकी नमी बूँदें बन जाती है। इसी तापमान को ड्यू पॉइंट कहते हैं।|Hawa thandi satah ko chhooti hai toh nami boondein banti hai. Woh temperature = DEW POINT.
+dew|जैसे हवा तीस डिग्री और सत्तर प्रतिशत नमी पर है, तो ड्यू पॉइंट लगभग चौबीस डिग्री है।|Hawa 30°C aur 70% nami: dew point lagbhag 24°C.
+dew|एसी का ठंडा पाइप इससे बहुत ठंडा होता है। इसलिए उस पर पानी बनता है।|AC ka thanda pipe isse bahut thanda hota hai. Isliye us par paani banta hai.
+ins|इलाज है इंसुलेशन। यह बाहर की सतह को गर्म रखता है, तो पानी नहीं बनता।|Ilaaj hai INSULATION: baahar ki satah garam rehti hai, paani nahi banta.
+bad|पर तीन गलतियाँ मत कीजिए। पहली, जोड़ खुला छोड़ना। हवा अंदर घुसी, तो पानी बनेगा।|Galti 1: jod khula chhodna. Hawa andar ghusi toh paani banega.
+bad|दूसरी, बहुत पतला इंसुलेशन। और तीसरी, फटा या दबा हुआ इंसुलेशन।|Galti 2: bahut patla insulation. Galti 3: phata ya daba hua insulation.
+drain|अगर पानी इनडोर यूनिट से गिर रहा है, तो ड्रेन पाइप जाम हो सकता है, या उसकी ढलान गलत हो सकती है।|Paani indoor unit se gir raha hai? Drain pipe jaam ya dhalaan galat ho sakti hai.
+end|आपके यहाँ पानी कहाँ से टपकता है? कमेंट में बताइए। अगले वीडियो में, मोटर के स्टार्टर।|Aapke yahan paani kahan se tapakta hai? Comment karein. Agla: DOL aur Star-Delta starter.

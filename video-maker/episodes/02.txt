@@ -1,0 +1,15 @@
+hook|दो कमरे, साइज़ बिल्कुल बराबर। फिर भी एक में एक टन का एसी काफी है, और दूसरे में डेढ़ टन भी कम पड़ता है। क्यों?|Do kamre, size barabar. Ek mein 1 ton AC kaafi, doosre mein 1.5 ton bhi kam. Kyun?
+hook|जवाब है, हीट लोड। यानी कमरे में हर घंटे कितनी गर्मी आ रही है।|Jawab hai HEAT LOAD, yaani kamre mein har ghante kitni garmi aa rahi hai.
+heat|यह गर्मी पाँच जगह से आती है। पहली, धूप, जो खिड़की के शीशे से अंदर आती है।|Garmi 5 jagah se aati hai. Pehli: dhoop, khidki ke sheeshe se.
+heat|दूसरी, गर्म दीवारें और छत। इसलिए सबसे ऊपर वाली मंज़िल का कमरा ज़्यादा गर्म होता है।|Doosri: garam deewarein aur chhat. Isliye top floor zyada garam hota hai.
+heat|तीसरी, कमरे में बैठे लोग। हमारा शरीर भी लगातार गर्मी छोड़ता है।|Teesri: kamre mein baithe log. Hamara shareer bhi garmi chhodta hai.
+heat|चौथी, लाइट, टीवी और कंप्यूटर जैसी मशीनें।|Chauthi: light, TV aur computer jaisi machinein.
+heat|और पाँचवीं, बाहर की गर्म हवा, जो दरवाज़े और दरारों से अंदर आती है।|Paanchvi: baahar ki garam hawa, darwaze aur daraaron se.
+ton|अब समझते हैं टन। एक टन एसी का मतलब उसका वज़न नहीं है।|Ab samajhte hain TON. 1 ton AC ka matlab uska wazan nahi hai.
+ton|एक टन का मतलब है, एक घंटे में बारह हज़ार बीटीयू गर्मी बाहर निकालने की क्षमता।|1 ton = ek ghante mein 12,000 BTU garmi baahar nikaalne ki kshamta.
+ppl|एक उदाहरण लेते हैं। ऑफिस में बैठा एक इंसान, हर घंटे लगभग साढ़े चार सौ बीटीयू गर्मी देता है।|Example: office mein baitha 1 insaan, har ghante lagbhag 450 BTU garmi deta hai.
+ppl|तो पाँच लोग मिलकर करीब सवा दो हज़ार बीटीयू। यानी लगभग शून्य दशमलव दो टन, सिर्फ लोगों की वजह से।|5 log = 2,250 BTU har ghante. Yaani lagbhag 0.2 ton, sirf logon ki wajah se.
+size|अगर एसी छोटा है, तो वह लगातार चलेगा, फिर भी कमरा ठीक से ठंडा नहीं होगा।|AC chhota hai? Lagataar chalega, phir bhi kamra theek se thanda nahi hoga.
+size|और अगर बहुत बड़ा है, तो जल्दी जल्दी बंद और चालू होगा, और कमरे की नमी ठीक से कम नहीं होगी।|AC bahut bada hai? Baar-baar on-off hoga, aur nami theek se kam nahi hogi.
+recap|इसलिए सिर्फ कमरे का साइज़ मत देखिए। धूप, छत, लोग, मशीनें और बाहर की हवा, पाँचों को गिनिए।|Sirf size mat dekhiye. Dhoop, chhat, log, machinein aur baahar ki hawa: paanchon giniye.
+end|आपका कमरा कौन सी मंज़िल पर है, और एसी कितने टन का है? कमेंट में बताइए। धन्यवाद!|Aapka kamra kaunsi manzil par hai, aur AC kitne ton ka hai? Comment mein bataiye!

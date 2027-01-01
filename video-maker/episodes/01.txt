@@ -1,0 +1,19 @@
+hook|क्या आप जानते हैं? एसी ठंडी हवा बनाता ही नहीं है!|Kya aap jaante hain? AC thandi hawa banata hi nahi hai!
+hook|तो फिर कमरा ठंडा कैसे होता है? चलिए, बिल्कुल आसान भाषा में समझते हैं।|Toh phir kamra thanda kaise hota hai? Chaliye, aasaan bhasha mein samajhte hain.
+idea|असल में, एसी कमरे की गर्मी उठाकर बाहर फेंकता है।|Asal mein, AC kamre ki garmi uthakar baahar phenkta hai.
+idea|जैसे पंप पानी को एक जगह से दूसरी जगह ले जाता है, वैसे ही एसी गर्मी को ले जाता है।|Jaise pump paani ko le jaata hai, waise hi AC garmi ko le jaata hai.
+idea|इस काम के लिए पाइप के अंदर एक खास गैस घूमती है। इसे रेफ्रिजरेंट कहते हैं।|Pipe ke andar ek khaas gas ghoomti hai. Ise refrigerant kehte hain.
+parts|एसी के चार मुख्य हिस्से होते हैं। इन्हें एक एक करके देखते हैं।|AC ke 4 mukhya hisse hote hain. Ek-ek karke dekhte hain.
+p1|पहला हिस्सा, इवैपोरेटर। यह कमरे के अंदर वाली यूनिट में होता है।|1. Evaporator: yeh andar wali unit mein hota hai.
+p1|यहाँ ठंडा रेफ्रिजरेंट कमरे की गर्मी सोख लेता है, और पंखा ठंडी हवा वापस भेजता है।|Thanda refrigerant kamre ki garmi sokh leta hai, aur fan thandi hawa wapas bhejta hai.
+p2|अब दूसरा हिस्सा, यानी कंप्रेसर। इसे एसी का दिल समझिए।|2. Compressor: ise AC ka dil samjhiye.
+p2|यह गैस को दबाता है, जिससे गैस का दबाव और तापमान दोनों बढ़ जाते हैं।|Yeh gas ko dabata hai, jisse pressure aur temperature dono badh jaate hain.
+p3|तीसरा हिस्सा, कंडेंसर। यह बाहर वाली यूनिट में होता है।|3. Condenser: yeh baahar wali unit mein hota hai.
+p3|यहाँ गर्म गैस अपनी गर्मी बाहर की हवा को दे देती है, और ठंडी होकर तरल बन जाती है।|Garam gas apni garmi baahar ki hawa ko deti hai, aur liquid ban jaati hai.
+p4|चौथा हिस्सा, एक्सपेंशन वाल्व। छोटे एसी में इसकी जगह पतली कैपिलरी ट्यूब भी होती है।|4. Expansion valve: chhote AC mein iski jagah capillary tube bhi hoti hai.
+p4|यहाँ दबाव अचानक गिरता है, और रेफ्रिजरेंट बहुत ठंडा हो जाता है।|Yahan pressure achanak girta hai, aur refrigerant bahut thanda ho jaata hai.
+cycle|अब यह ठंडा रेफ्रिजरेंट फिर से अंदर जाता है, और यही चक्र चलता रहता है।|Ab thanda refrigerant phir andar jaata hai, aur yahi cycle chalti rehti hai.
+cycle|ध्यान रखिए, यह एक बंद सिस्टम है। गैस पेट्रोल की तरह खर्च नहीं होती। गैस कम है, तो लीक की जाँच करवाइए।|Yeh band system hai. Gas petrol ki tarah kharch nahi hoti. Gas kam hai, toh leak check karwaiye.
+recap|तो याद रखिए। इवैपोरेटर गर्मी लेता है, कंप्रेसर दबाता है, कंडेंसर गर्मी छोड़ता है, और एक्सपेंशन वाल्व ठंडा करता है।|Evaporator garmi leta hai, compressor dabata hai, condenser garmi chhodta hai, expansion valve thanda karta hai.
+end|अगले वीडियो में देखेंगे, एसी ठंडा न करे तो सबसे पहले क्या चेक करें।|Agle video mein: AC thanda na kare toh sabse pehle kya check karein.
+end|आपका कोई सवाल है? कमेंट में ज़रूर पूछिए। धन्यवाद!|Aapka koi sawaal hai? Comment mein zaroor poochhiye. Dhanyavaad!

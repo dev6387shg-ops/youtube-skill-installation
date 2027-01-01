@@ -1,0 +1,11 @@
+hook|एसी की गैस। आर बाईस, आर चार सौ दस ए, और आर बत्तीस। इनमें फ़र्क क्या है?|AC ki gas: R22, R410A, R32. Inme fark kya hai?
+r|पहले आर बाईस। पुराने एसी में मिलती है। यह ओज़ोन परत को नुकसान करती है, इसलिए इसे हटाया जा रहा है।|R22: purane AC mein. Ozone layer ko nuksaan, isliye hataya ja raha hai.
+r|आर एक सौ चौंतीस ए। यह गाड़ियों के एसी और बड़े चिलर में मिलती रही है।|R134a: gaadi ke AC aur bade chiller mein milti rahi hai.
+r|आर चार सौ दस ए। ओज़ोन के लिए सुरक्षित, पर इसका दबाव आर बाईस से काफी ज़्यादा है।|R410A: ozone ke liye surakshit, par pressure R22 se kaafi zyada.
+r|और आर बत्तीस। आजकल के बहुत से नए एसी में यही है। इसका पर्यावरण पर असर आर चार सौ दस ए से कम है।|R32: bahut se naye AC mein. Paryavaran par asar R410A se kam.
+gwp|इस असर को जीडब्ल्यूपी से नापते हैं। नंबर जितना कम, उतना अच्छा।|Is asar ko GWP se naapte hain. Number jitna kam, utna achha.
+fire|पर एक बात। आर बत्तीस हल्की ज्वलनशील है। इसलिए सही औज़ार और खुली हवा ज़रूरी है।|Par R32 halki jwalansheel hai. Sahi tools aur khuli hawa zaroori.
+mix|सबसे ज़रूरी नियम। एक गैस की जगह दूसरी गैस कभी मत भरिए, और दो गैस मिलाइए भी मत।|Sabse zaroori: ek gas ki jagah doosri KABHI mat bhariye. Milaiye bhi mat.
+mix|दबाव, तेल और पार्ट, सब गैस के हिसाब से बने होते हैं।|Pressure, oil aur parts, sab gas ke hisaab se bante hain.
+lab|कौन सी गैस है, यह एसी के लेबल पर लिखा होता है। वही गैस, और उतनी ही मात्रा।|Kaunsi gas hai, AC ke label par likha hota hai. Wahi gas, utni hi maatra.
+end|अपने एसी का लेबल देखिए, और कमेंट में लिखिए, कौन सी गैस है। अगले वीडियो में, कॉपर पाइप का साइज़।|AC ka label dekhiye: kaunsi gas hai? Comment karein. Agla: copper pipe ka size.
