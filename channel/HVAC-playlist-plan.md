@@ -30,21 +30,21 @@
 - **Page 2.3, fan law 8:** Pressure fan size ke cube se badhta likha hai. Sahi: square se (same speed aur density par).
 - **Section 13:** Electrical aag aur bijli ke jhatke ki kuch salah purani hai. Part 13 ke liye current safety guidance use karein.
 
-## Upload schedule (IST, sab Public)
+## Upload status (1 January 2027)
 
-| Video | File | Date aur time |
-|---|---|---|
-| Part 1: AC kaise kaam karta hai | 01-ac-kaise-kaam-karta-hai.mp4 | Fri 1 Jan, 1:35 PM |
-| AC thanda nahi kar raha? 5 check | 01b-ac-thanda-nahi.mp4 | Sat 2 Jan, 6 PM |
-| Part 2: 1 ton ya 1.5 ton | 02-heat-load-1-ton-ya-1.5-ton.mp4 | Sun 3 Jan, 6 PM |
-| Part 3: Ton, BTU, kW | 03-ton-btu-kw.mp4 | Wed 6 Jan, 6 PM |
-| Part 4: 24°C par bhi garmi | 04-24-degree-garmi.mp4 | Sun 10 Jan, 6 PM |
-| Part 5: Psychrometric chart | 05-psychrometric-chart.mp4 | Wed 13 Jan, 6 PM |
-| Part 6: Taazi hawa aur filter | 06-taazi-hawa-filter.mp4 | Sun 17 Jan, 6 PM |
-| Part 7: Duct | 07-duct.mp4 | Wed 20 Jan, 6 PM |
-| Part 8: Fan laws aur VFD | 08-fan-laws.mp4 | Sun 24 Jan, 6 PM |
-| Part 9: R22, R410A, R32 | 09-refrigerant-gas.mp4 | Wed 27 Jan, 6 PM |
-| Part 10: Copper pipe | 10-copper-pipe.mp4 | Sun 31 Jan, 6 PM |
-| Part 11: Paani tapakna | 11-paani-tapakna.mp4 | Wed 3 Feb, 6 PM |
-| Part 12: DOL aur Star-Delta | 12-dol-star-delta.mp4 | Sun 7 Feb, 6 PM |
-| Part 13: 10 safety niyam | 13-safety-niyam.mp4 | Wed 10 Feb, 6 PM |
+| Video | Status |
+|---|---|
+| Part 1: AC kaise kaam karta hai | [Live](https://www.youtube.com/watch?v=woEBMLltKBQ) |
+| AC thanda nahi kar raha? 5 check | [Live](https://www.youtube.com/watch?v=RhmRhOSvb6o) |
+| Part 2: 1 ton ya 1.5 ton | [Live](https://www.youtube.com/watch?v=k3_hu-n1ZjE) |
+| Part 3: Ton, BTU, kW | [Live](https://www.youtube.com/watch?v=Qh62ylh_6R8) |
+| Part 4: 24°C par bhi garmi | [Live](https://www.youtube.com/watch?v=ZFVKT_H7V9M) |
+| Part 5: Psychrometric chart | [Live](https://www.youtube.com/watch?v=XDylc7QzPcE) |
+| Part 6: Taazi hawa aur filter | [Live](https://www.youtube.com/watch?v=6TNbQK1YRBA) |
+| Part 7: Duct | [Live](https://www.youtube.com/watch?v=8YB4HlzjE5E) |
+| Part 8: Fan laws aur VFD | [Live](https://www.youtube.com/watch?v=1EvpcbPZ-c8) |
+| Part 9: R22, R410A, R32 | [Live](https://www.youtube.com/watch?v=j0w6XgDeUPM) |
+| Part 10: Copper pipe | Baaki: YouTube ki daily upload limit, 2 January ko retry |
+| Part 11: Paani tapakna | Baaki: YouTube ki daily upload limit, 2 January ko retry |
+| Part 12: DOL aur Star-Delta | Baaki: YouTube ki daily upload limit, 2 January ko retry |
+| Part 13: 10 safety niyam | Baaki: YouTube ki daily upload limit, 2 January ko retry |

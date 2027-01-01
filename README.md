@@ -8,7 +8,7 @@ Tools and content for a Hindi/Hinglish HVAC YouTube channel, plus a Claude Code 
 |---|---|
 | `youtube-transcript-plugin/` | Claude Code plugin with the `youtube-transcript` skill |
 | `video-maker/` | Scripts and animation code that build the HVAC videos |
-| `channel/` | Playlist plan, upload schedule and thumbnails |
+| `channel/` | Playlist plan, upload status and thumbnails |
 
 ## youtube-transcript skill
 
