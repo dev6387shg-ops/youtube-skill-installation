@@ -30,7 +30,7 @@
 - **Page 2.3, fan law 8:** Pressure fan size ke cube se badhta likha hai. Sahi: square se (same speed aur density par).
 - **Section 13:** Electrical aag aur bijli ke jhatke ki kuch salah purani hai. Part 13 ke liye current safety guidance use karein.
 
-## Upload status (1 January 2027)
+## Upload status (2 January 2027)
 
 | Video | Status |
 |---|---|
@@ -44,7 +44,7 @@
 | Part 7: Duct | [Live](https://www.youtube.com/watch?v=8YB4HlzjE5E) |
 | Part 8: Fan laws aur VFD | [Live](https://www.youtube.com/watch?v=1EvpcbPZ-c8) |
 | Part 9: R22, R410A, R32 | [Live](https://www.youtube.com/watch?v=j0w6XgDeUPM) |
-| Part 10: Copper pipe | Baaki: YouTube ki daily upload limit, 2 January ko retry |
-| Part 11: Paani tapakna | Baaki: YouTube ki daily upload limit, 2 January ko retry |
-| Part 12: DOL aur Star-Delta | Baaki: YouTube ki daily upload limit, 2 January ko retry |
-| Part 13: 10 safety niyam | Baaki: YouTube ki daily upload limit, 2 January ko retry |
+| Part 10: Copper pipe | [Live](https://www.youtube.com/watch?v=z3xXlU9aWoU) |
+| Part 11: Paani tapakna | [Live](https://www.youtube.com/watch?v=wazCBVo1uyo) |
+| Part 12: DOL aur Star-Delta | [Live](https://www.youtube.com/watch?v=aR5PuN7SXmw) |
+| Part 13: 10 safety niyam | [Live](https://www.youtube.com/watch?v=-w34VcsRqQQ) |
